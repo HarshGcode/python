@@ -1,0 +1,2 @@
+Hello, VS Code!
+This is a sample file handling program.

@@ -1,0 +1,6 @@
+import math
+
+#calculate circle
+radius = 78                           
+area = math.pi*radius**2
+print(area)
